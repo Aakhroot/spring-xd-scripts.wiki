@@ -8,6 +8,7 @@ _Please feel free to point me towards existing any such effort that work can be 
 
 #Project Structure
 
-![](https://github.com/Aakhroot/spring-xd-scripts/docs/images/projectStructure.jpeg)
+[Project structure of spring-xd-scripts project](https://github.com/Aakhroot/spring-xd-scripts/docs/images/projectStructure.jpeg)
+
 
 
