@@ -5,3 +5,7 @@ Objective of this project is to make life easier for someone who is just startin
 I have written such scripts and wanted to park them somewhere before they got lost. In future; may be these scripts can be import to _spring-projects/spring-xd/scripts_. At this point I am not very sure what could be the best place to house them.
 
 _Please feel free to point me towards existing any such effort that work can be consolidated._
+
+#Project Structure
+
+
